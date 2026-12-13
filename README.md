@@ -74,7 +74,7 @@ Everything profiled for alphin is published on APIs.io rather than in this repos
 
 ### APIs (1)
 
-- [alphin API](https://apis.io/apis/alphin/alphin-api/) — Backend API for alphin App
+- [alphin Sample API](https://apis.io/apis/alphin/alphin-sample-api/) — The sample API from alphin, for sample.
 
 ### Published properties
 
